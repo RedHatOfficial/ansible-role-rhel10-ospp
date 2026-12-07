@@ -43,6 +43,7 @@ DISA_STIG_RHEL_10_200722: true
 DISA_STIG_RHEL_10_200740: true
 DISA_STIG_RHEL_10_300000: true
 DISA_STIG_RHEL_10_300010: true
+DISA_STIG_RHEL_10_300085: true
 DISA_STIG_RHEL_10_400400: true
 DISA_STIG_RHEL_10_400405: true
 DISA_STIG_RHEL_10_400410: true
@@ -136,6 +137,8 @@ audit_perm_change_failed_ppc64le: true
 audit_perm_change_success: true
 audit_perm_change_success_aarch64: true
 audit_perm_change_success_ppc64le: true
+audit_service_management: true
+audit_service_management_ppc64le: true
 auditd_data_retention_flush: true
 auditd_freq: true
 auditd_log_format: true
